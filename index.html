@@ -10,7 +10,7 @@
 <title>Nima Mohseni — Environmental &amp; Energy Systems Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Fira+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --petrol:#123746; --turq:#218c83; --turq-dark:#176b63; --gold:#d5a45c; --gold-dark:#96690f;
@@ -397,7 +397,7 @@ section{padding-top:clamp(56px,7vw,80px);scroll-margin-top:76px}
             <a class="btn" href="https://www.linkedin.com/in/nimamohsenial" target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
               <span data-i18n="ctaLi">Connect on LinkedIn</span></a>
-            <a class="btn" href="Lebenslauf-Nima-Mohseni-Almachoovan-Werkstudent-Praktikum-DE-2-Seiten.pdf" download>Download CV (PDF)</a> <a class="text-link" href="#projects"><span data-i18n="ctaProj">Engineering projects</span><span class="arr" aria-hidden="true">→</span></a>
+            <a id="cv-de" class="btn" href="Lebenslauf-Nima-Mohseni-Almachoovan-Werkstudent-Praktikum-DE-2-Seiten.pdf" download>Download CV (DE)</a> <a id="cv-en" class="text-link" href="CV-Nima-Mohseni-Almachoovan-Working-Student-Internship-EN-2-Pages.pdf" download>Download CV (EN)</a> <a class="text-link" href="#projects"><span data-i18n="ctaProj">Engineering projects</span><span class="arr" aria-hidden="true">→</span></a>
             <a class="text-link" href="#contact"><span data-i18n="ctaContact">Contact</span><span class="arr" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -816,12 +816,12 @@ function setLang(l){
   });
   document.getElementById("btn-en").setAttribute("aria-pressed", l === "en");
   document.getElementById("btn-de").setAttribute("aria-pressed", l === "de");
-  document.title = l === "de"
+  var cvDe=document.getElementById("cv-de"),cvEn=document.getElementById("cv-en");if(cvDe&&cvEn){cvDe.className=l==="de"?"btn":"text-link";cvEn.className=l==="en"?"btn":"text-link";}document.title = l === "de"
     ? "Nima Mohseni — Ingenieur für Umwelt- und Energiesysteme"
     : "Nima Mohseni — Environmental & Energy Systems Engineer";
 }
-document.getElementById("btn-en").addEventListener("click", function(){ setLang("en"); });
-document.getElementById("btn-de").addEventListener("click", function(){ setLang("de"); });
+document.getElementById("btn-en").addEventListener("click", function(){ window.__langManual=true; setLang("en"); });
+document.getElementById("btn-de").addEventListener("click", function(){ window.__langManual=true; setLang("de"); });(function(){var fallback=function(){if(!window.__langManual)setLang((navigator.language||"en").toLowerCase().indexOf("de")===0?"de":"en");};if(window.fetch){fetch("https://ipapi.co/json/").then(function(r){return r.json();}).then(function(d){var c=d&&(d.country_code||d.country);if(c){if(!window.__langManual)setLang(c==="DE"?"de":"en");}else fallback();}).catch(fallback);}else fallback();})();
 document.getElementById("year").textContent = new Date().getFullYear();
 document.getElementById("copyMail").addEventListener("click", function(){
   var done = function(){
