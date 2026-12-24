@@ -17,7 +17,7 @@
   --paper:#ffffff; --mist:#f1f3ef; --ink:#1d2b32; --muted:#5b6a70; --line:#d8ded9; --line-soft:#e6eae5;
   --font-body:"Fira Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --font-head:"Barlow Semi Condensed","Fira Sans",system-ui,sans-serif;
-  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+  --font-mono:"Fira Sans",ui-monospace,SFMono-Regular,monospace;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -179,7 +179,7 @@ section{padding:78px 0 0;scroll-margin-top:80px}
 
 /* ---------- industrial visits ---------- */
 .sheet{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.shot{margin:0}
+.shot{margin:0} .shot img{width:100%;height:auto;display:block;border:1px solid var(--line);background:var(--mist)}
 .shot .empty{aspect-ratio:4/3;border:1px dashed #b9c4ba;background:var(--mist);
   display:flex;align-items:center;justify-content:center;color:var(--muted);
   font-family:var(--font-mono);font-size:12.5px;text-align:center;padding:16px}
@@ -397,7 +397,7 @@ section{padding-top:clamp(56px,7vw,80px);scroll-margin-top:76px}
             <a class="btn" href="https://www.linkedin.com/in/nimamohsenial" target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
               <span data-i18n="ctaLi">Connect on LinkedIn</span></a>
-            <a class="text-link" href="#projects"><span data-i18n="ctaProj">Engineering projects</span><span class="arr" aria-hidden="true">→</span></a>
+            <a class="btn" href="Lebenslauf-Nima-Mohseni-Almachoovan-Werkstudent-Praktikum-DE-2-Seiten.pdf" download>Download CV (PDF)</a> <a class="text-link" href="#projects"><span data-i18n="ctaProj">Engineering projects</span><span class="arr" aria-hidden="true">→</span></a>
             <a class="text-link" href="#contact"><span data-i18n="ctaContact">Contact</span><span class="arr" aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -576,20 +576,19 @@ section{padding-top:clamp(56px,7vw,80px);scroll-margin-top:76px}
       <div class="rail"><span class="no">04</span><h2 data-i18n="hVisits">Industrial visits &amp; practical insights</h2><div class="rule"></div></div>
       <div>
         <p class="body" style="margin-top:0" data-i18n="visits1">Engineering judgement grows on site: in plants, test facilities and workshops, where drawings meet steel, valves and operating routines. This section documents that side of my work — photographs from industrial visits, technical inspections and university project sites, each with a caption recording the facility, the technology and what it shows.</p>
-        <p class="body" data-i18n="visits2">The photographs are being prepared for publication and will be added here with their captions. In the meantime, I am glad to talk through the visits and inspections behind them in conversation.</p>
+        <p class="body">Project gallery: 3D sketches of the Isfahan CNG skid from the Final Book documentation. Images credited to Akaam.</p>
         <div class="sheet">
           <figure class="shot">
-            <div class="empty" data-i18n="shotEmpty1">Photograph to follow</div>
-            <figcaption><b>Fig. 02</b> — <span data-i18n="shotCap1">Industrial visit: facility, technology and date to be captioned with the photograph.</span></figcaption>
+            <a href="assets/finalbook-isfahan-3d-01.png"><img src="assets/finalbook-isfahan-3d-01.png" alt="Final Book Isfahan CNG skid 3D sketch 01" loading="lazy"></a>
+            <figcaption><b>Fig. 02</b> — <span>Final Book — Isfahan CNG skid, 3D sketch (01). Credit: Akaam.</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="empty" data-i18n="shotEmpty2">Photograph to follow</div>
-            <figcaption><b>Fig. 03</b> — <span data-i18n="shotCap2">Technical inspection: equipment and inspection context to be captioned with the photograph.</span></figcaption>
+            <a href="assets/finalbook-isfahan-3d-70.jpeg"><img src="assets/finalbook-isfahan-3d-70.jpeg" alt="Final Book Isfahan CNG skid 3D sketch 70" loading="lazy"></a>
+            <figcaption><b>Fig. 03</b> — <span>Final Book — Isfahan CNG skid, 3D sketch (70). Credit: Akaam.</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="empty" data-i18n="shotEmpty3">Photograph to follow</div>
-            <figcaption><b>Fig. 04</b> — <span data-i18n="shotCap3">University project site: installation and project context to be captioned with the photograph.</span></figcaption>
-          </figure>
+            <a href="assets/finalbook-isfahan-3d-71.jpeg"><img src="assets/finalbook-isfahan-3d-71.jpeg" alt="Final Book Isfahan CNG skid 3D sketch 71" loading="lazy"></a>
+            <figcaption><b>Fig. 04</b> — <span>Final Book — Isfahan CNG skid, 3D sketch (71). Credit: Akaam.</span></figcaption></figure><figure class="shot"><a href="assets/finalbook-isfahan-3d-72.jpeg"><img src="assets/finalbook-isfahan-3d-72.jpeg" alt="Final Book Isfahan CNG skid 3D sketch 72" loading="lazy"></a><figcaption><b>Fig. 05</b> — <span>Final Book — Isfahan CNG skid, 3D sketch (72). Credit: Akaam.</span></figcaption></figure><figure class="shot"><a href="assets/finalbook-isfahan-3d-73.jpeg"><img src="assets/finalbook-isfahan-3d-73.jpeg" alt="Final Book Isfahan CNG skid 3D sketch 73" loading="lazy"></a><figcaption><b>Fig. 06</b> — <span>Final Book — Isfahan CNG skid, 3D sketch (73). Credit: Akaam.</span></figcaption></figure>
         </div>
       </div>
     </div>
